@@ -1,16 +1,16 @@
 {
-    "version": "0.2.0-rc.7",
+    "version": "0.2.0-rc.8",
     "description": "Installer for the Anka framework (installs anka-setup, which sets up the rest)",
     "homepage": "https://github.com/Anka-Tech/scoop-anka-framework",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://cli.ankatech.com.br/installer/0.2.0-rc.7/anka-setup_windows_amd64.exe#/anka-setup.exe",
-            "hash": "b6770c47b1adee21af94e478e482bed65241d08c1bd452fa6e008f857f6e3e58"
+            "url": "https://cli.ankatech.com.br/installer/0.2.0-rc.8/anka-setup_windows_amd64.exe#/anka-setup.exe",
+            "hash": "3c3fbb5b17eb44e2d95f7676b2c51fdd4a74f8c6b15842c016b797b47663e2f1"
         },
         "arm64": {
-            "url": "https://cli.ankatech.com.br/installer/0.2.0-rc.7/anka-setup_windows_arm64.exe#/anka-setup.exe",
-            "hash": "cc8450439a2fdf85d77e64be2d5ba3fdf5bb83f226d212d2bb83363f58864cf7"
+            "url": "https://cli.ankatech.com.br/installer/0.2.0-rc.8/anka-setup_windows_arm64.exe#/anka-setup.exe",
+            "hash": "fd870e06dd2dad7d87c97bd0ea4b900acc789e104a67601e9a37a70ea1715dc8"
         }
     },
     "bin": "anka-setup.exe",
