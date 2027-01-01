@@ -18,3 +18,7 @@ After editing the manifest, run from the repo root, with Scoop installed:
 .\bin\checkver.ps1 anka      # checks the version found by checkver
 .\bin\checkver.ps1 anka -u   # also rewrites the manifest with the new URL and hash
 ```
+
+## Privacy
+
+The privacy policy of the Anka CLI and of `anka-setup` is in [docs/legal/PRIVACY.md](docs/legal/PRIVACY.md).
